@@ -2,7 +2,7 @@
     {
         "judul": "Halaman Profil Pertama",
         "kategori": "HTML",
-        "gambar": "img/proyek-profil.png",
+        "gambar": "img/modul11.jpg",
         "alt": "Tangkapan layar halaman profil Alda Azizah",
         "deskripsi": "Halaman web pertama saya, dibuat dengan HTML dasar."
     },
@@ -23,22 +23,22 @@
     {
         "judul": "Portofolio Responsif",
         "kategori": "CSS",
-        "gambar": "img/proyek-responsif.png",
+        "gambar": "img/berandaaaaaaa.png",
         "alt": "Tangkapan layar portofolio di ponsel dan laptop",
         "deskripsi": "Rapi di ponsel, tablet, dan laptop dengan Flexbox."
     },
     {
-        "judul": "Kalkulator Nilai Rapor",
+        "judul": "Kode JavaScript",
         "kategori": "JavaScript",
-        "gambar": "img/proyek-kalkulator.png",
+        "gambar": "img/kode js.png",
         "alt": "Tangkapan layar hasil kalkulator nilai di Console",
-        "deskripsi": "Rata-rata dan predikat nilai dengan fungsi JavaScript."
+        "deskripsi": "Latihan membuat logika pemrograman menggunakan fungsi, kondisi, array, dan perulangan JavaScript."
     },
     {
-        "judul": "Lima Soal Logika",
+        "judul": "Hasil Console JavaScript",
         "kategori": "JavaScript",
-        "gambar": "img/proyek-logika.png",
+        "gambar": "img/consolee.jpeg",
         "alt": "Tangkapan layar hasil uji lima soal logika",
-        "deskripsi": "Lima fungsi logika yang masing-masing diuji 3 masukan."
+        "deskripsi": "Latihan menjalankan dan menguji kode JavaScript melalui Console untuk melihat hasil program."
     }
 ]

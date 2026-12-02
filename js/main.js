@@ -44,14 +44,23 @@ if (tombolTema) {
   });
 }
 
-// 3. Penghitung karakter pesan (halaman Kontak)
+// 3. Penghitung karakter dan tombol kosongkan (halaman Kontak)
 const kotakPesan = document.querySelector("#pesan");
 const hitungKarakter = document.querySelector("#hitung-karakter");
+const tombolKosongkan = document.querySelector("#tombol-kosongkan");
 
 if (kotakPesan) {
   kotakPesan.addEventListener("input", () => {
     hitungKarakter.textContent = `${kotakPesan.value.length}/300 karakter`;
   });
+
+  if (tombolKosongkan) {
+    tombolKosongkan.addEventListener("click", () => {
+      kotakPesan.value = "";
+      hitungKarakter.textContent = "0/300 karakter";
+      kotakPesan.focus();
+    });
+  }
 }
 
 // 4. Daftar proyek dan filter (halaman Proyek), data dari data/proyek.json
